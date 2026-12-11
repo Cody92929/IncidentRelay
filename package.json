@@ -1,0 +1,24 @@
+{
+  "name": "incidentrelay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000 --strictPort",
+    "build": "vite build --base ./",
+    "preview": "vite preview --host 0.0.0.0 --port 3000 --strictPort",
+    "test": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest tests -q",
+    "deploy:studio": "node scripts/studionet.mjs deploy",
+    "demo:studio": "node scripts/studionet.mjs demo",
+    "test:browser": "node --test tests/dashboard.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.2.8",
+    "genlayer-js": "2.2.0",
+    "viem": "2.46.3"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2",
+    "vite": "7.3.1"
+  }
+}
